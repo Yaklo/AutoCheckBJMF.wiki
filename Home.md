@@ -1,4 +1,5 @@
 Welcome to the AutoCheckBJMF wiki!
+
 ---
 # 1.程序安装
 # Windows
